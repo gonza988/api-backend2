@@ -6,7 +6,7 @@ const router = Router();
 
 router.post('/login', login);
 // router.post('/current', auth, authorizeRoles('admin','user'), logout);
-router.get('/current', auth, authorizeRoles('admin','user'),getCurrentUser);
+router.get('/current', auth, authorizeRoles('admin','user','organizer'),getCurrentUser);
 router.post('/logout', logout);
 router.post('/register', register);
 
