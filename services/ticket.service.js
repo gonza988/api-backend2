@@ -33,7 +33,7 @@ export class TicketService {
       throw new HttpError(409, 'Ya tenés una inscripción activa para este evento');
     }
 
-    const confirmedCount = await this.ticketRepository.countConfirmed(eventId);
+    const confirmedCount = await this.ticketRepository.firmed(eventId);
     if (confirmedCount + qty > event.capacity) {
       throw new HttpError(409, 'No hay cupos suficientes disponibles');
     }

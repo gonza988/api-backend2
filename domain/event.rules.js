@@ -1,4 +1,4 @@
-mport mongoose from "mongoose";
+import mongoose from "mongoose";
 import {
     DOMAIN_EVENT_TYPES,
     EVENT_STATUSES,
